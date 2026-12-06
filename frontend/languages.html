@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Programming Languages | CODEVERSE</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <span class="logo-icon">&lt;/&gt;</span>
+        CODE<span>VERSE</span>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="languages.html" class="active">Languages</a>
+         <a href="learning.html">Learning</a>
+        <a href="leaderboard.html">Leaderboard</a>
+         <a href="profile.html">Profile</a>
+        <a href="about.html">About</a>
+    </nav>
+
+
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="page-hero">
+
+        <span class="tag">EXPLORE & LEARN</span>
+
+        <h1>
+            Choose Your <span>Programming Language</span>
+        </h1>
+
+        <p>
+            Select a language, test your knowledge and become
+            a better programmer with CODEVERSE.
+        </p>
+
+        <!-- SEARCH -->
+        <form class="language-search" id="languageSearchForm">
+
+            <input
+                type="search"
+                id="languageSearch"
+                placeholder="Search programming language..."
+                aria-label="Search programming language"
+            >
+
+            <button type="submit">Search</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- LANGUAGES SECTION -->
+    <section class="section">
+
+        <div class="language-grid full-grid" id="languageGrid">
+
+            <!-- JAVA -->
+            <div class="language-card">
+
+                <div class="language-icon java">☕</div>
+
+                <h3>Java</h3>
+
+                <p>
+                    Practice Java basics, OOP, inheritance
+                    and programming concepts.
+                </p>
+
+                <div class="language-info">
+                    <span>📘 50 Questions</span>
+                    <span>Beginner to Advanced</span>
+                </div>
+
+                <a href="practice.html?language=Java">
+                    Start Quiz →
+                </a>
+
+            </div>
+
+
+            <!-- PYTHON -->
+            <div class="language-card">
+
+                <div class="language-icon python">🐍</div>
+
+                <h3>Python</h3>
+
+                <p>
+                    Learn Python syntax, functions, loops
+                    and problem solving.
+                </p>
+
+                <div class="language-info">
+                    <span>📘 50 Questions</span>
+                    <span>Beginner to Advanced</span>
+                </div>
+
+                <a href="practice.html?language=Python">
+                    Start Quiz →
+                </a>
+
+            </div>
+
+
+            <!-- C -->
+            <div class="language-card">
+
+                <div class="language-icon cpp">C</div>
+
+                <h3>C Programming</h3>
+
+                <p>
+                    Test your knowledge of variables,
+                    pointers, arrays and functions.
+                </p>
+
+                <div class="language-info">
+                    <span>📘 50 Questions</span>
+                    <span>Beginner to Advanced</span>
+                </div>
+
+                <a href="practice.html?language=C">
+                    Start Quiz →
+                </a>
+
+            </div>
+
+
+            <!-- C++ -->
+            <div class="language-card">
+
+                <div class="language-icon cpp">C++</div>
+
+                <h3>C++</h3>
+
+                <p>
+                    Explore OOP, classes, objects
+                    and C++ programming logic.
+                </p>
+
+                <div class="language-info">
+                    <span>📘 50 Questions</span>
+                    <span>Beginner to Advanced</span>
+                </div>
+
+                <a href="practice.html?language=Cpp">
+                    Start Quiz →
+                </a>
+
+            </div>
+
+
+            <!-- JAVASCRIPT -->
+            <div class="language-card">
+
+                <div class="language-icon js">JS</div>
+
+                <h3>JavaScript</h3>
+
+                <p>
+                    Practice variables, functions, DOM
+                    and JavaScript concepts.
+                </p>
+
+                <div class="language-info">
+                    <span>📘 50 Questions</span>
+                    <span>Beginner to Advanced</span>
+                </div>
+
+                <a href="practice.html?language=JavaScript">
+                    Start Quiz →
+                </a>
+
+            </div>
+
+
+            <!-- HTML -->
+            <div class="language-card">
+
+                <div class="language-icon html-icon">5</div>
+
+                <h3>HTML</h3>
+
+                <p>
+                    Learn tags, forms, tables, semantic
+                    elements and web structure.
+                </p>
+
+                <div class="language-info">
+                    <span>📘 50 Questions</span>
+                    <span>Beginner to Advanced</span>
+                </div>
+
+                <a href="practice.html?language=HTML">
+                    Start Quiz →
+                </a>
+
+            </div>
+
+
+            <!-- CSS -->
+            <div class="language-card">
+
+                <div class="language-icon css-icon">3</div>
+
+                <h3>CSS</h3>
+
+                <p>
+                    Test your knowledge of selectors,
+                    layouts, flexbox and styling.
+                </p>
+
+                <div class="language-info">
+                    <span>📘 50 Questions</span>
+                    <span>Beginner to Advanced</span>
+                </div>
+
+                <a href="practice.html?language=CSS">
+                    Start Quiz →
+                </a>
+
+            </div>
+
+
+            <!-- SQL -->
+            <div class="language-card">
+
+                <div class="language-icon sql-icon">DB</div>
+
+                <h3>SQL</h3>
+
+                <p>
+                    Practice queries, joins, database
+                    concepts and commands.
+                </p>
+
+                <div class="language-info">
+                    <span>📘 50 Questions</span>
+                    <span>Beginner to Advanced</span>
+                </div>
+
+                <a href="practice.html?language=SQL">
+                    Start Quiz →
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- NO RESULTS MESSAGE -->
+        <p id="languageNoResults" hidden>
+            No programming language found. Try another search.
+        </p>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <a href="index.html" class="logo">
+        <span class="logo-icon">&lt;/&gt;</span>
+        CODE<span>VERSE</span>
+    </a>
+
+    <p>Code. Challenge. Compete. Become a Developer.</p>
+
+    <p class="copyright">
+        © 2026 CODEVERSE. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script src="main.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const searchForm = document.getElementById("languageSearchForm");
+    const searchInput = document.getElementById("languageSearch");
+    const cards = document.querySelectorAll(".language-card");
+    const noResults = document.getElementById("languageNoResults");
+
+    function searchLanguages() {
+
+        const searchValue = searchInput.value
+            .trim()
+            .toLowerCase();
+
+        let visibleCount = 0;
+
+        cards.forEach(card => {
+
+            const language = card.querySelector("h3")
+                .textContent
+                .toLowerCase();
+
+            if (language.includes(searchValue)) {
+
+                card.style.display = "";
+                visibleCount++;
+
+            } else {
+
+                card.style.display = "none";
+
+            }
+
+        });
+
+        noResults.hidden = visibleCount !== 0;
+
+    }
+
+    // Search button
+    searchForm.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+        searchLanguages();
+
+    });
+
+    // Live search while typing
+    searchInput.addEventListener("input", searchLanguages);
+
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Play Quiz | CODEVERSE</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">CODEVERSE</a>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="languages.html">Languages</a>
+        <a href="practice.html">Practice Zone</a>
+        <a href="learning.html">Learning Hub</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="profile.html">Profile</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <div class="nav-buttons">
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+            ☰
+        </button>
+    </div>
+</header>
+
+<main class="quiz-container">
+
+<div class="question-limit-control">
+    <label for="questionLimit">Number of Questions:</label>
+
+    <select id="questionLimit">
+        <option value="5">5 Questions</option>
+        <option value="10">10 Questions</option>
+        <option value="15">15 Questions</option>
+        <option value="20" selected>20 Questions</option>
+    </select>
+</div>
+
+
+    <section class="quiz-header">
+        <div class="quiz-category">
+            <h2 id="categoryName">Programming Quiz</h2>
+            <p id="difficultyLabel">Easy</p>
+        </div>
+
+        <div class="quiz-timer">
+            <span>Time Left</span>
+            <h3 id="timer">00:00</h3>
+        </div>
+    </section>
+
+    <section class="quiz-progress">
+        <div class="progress-info">
+            <span id="questionNumber">Question 1</span>
+            <span id="progressPercent">0%</span>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </section>
+
+    <section class="quiz-card">
+
+        <h3 id="questionText">Loading question...</h3>
+
+        <pre id="codeBox" class="code-box"></pre>
+
+        <div id="optionsList" class="options-list">
+            <!-- Options will be added by JavaScript -->
+        </div>
+
+        <div id="explanation" class="explanation hidden">
+            <h4 id="answerStatus"></h4>
+            <p id="explanationText"></p>
+        </div>
+
+        <div class="quiz-actions">
+            <button
+                type="button"
+                class="btn btn-secondary"
+                onclick="exitQuiz()">
+                Exit Quiz
+            </button>
+
+            <button
+                type="button"
+                class="btn btn-primary"
+                id="nextButton"
+                onclick="nextQuestion()"
+                disabled>
+                Next Question
+            </button>
+        </div>
+
+    </section>
+
+</main>
+
+<script src="main.js"></script>
+<script src="quiz.js"></script>
+
+</body>
+</html>

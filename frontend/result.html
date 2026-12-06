@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz Result | CODEVERSE</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        CODE<span>VERSE</span>
+    </a>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="languages.html">Languages</a>
+        <a href="practice.html">Practice Zone</a>
+        <a href="learning.html">Learning Hub</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="profile.html">Profile</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <div class="nav-buttons">
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+            ☰
+        </button>
+    </div>
+
+</header>
+
+<main class="result-page">
+
+    <div class="result-container">
+
+        <div class="result-icon">🏆</div>
+
+        <p class="result-tag">QUIZ COMPLETED</p>
+
+        <h1>Your <span>Result</span></h1>
+
+        <p class="result-message" id="resultMessage">
+            Great job! Keep learning.
+        </p>
+
+        <!-- PLAYER DETAILS -->
+        <div class="result-player">
+            <p>Player ID: <strong id="playerId">-</strong></p>
+            <p>Player Name: <strong id="playerName">Player</strong></p>
+        </div>
+
+        <!-- SCORE -->
+        <div class="score-circle">
+            <h2 id="score">0/0</h2>
+            <p>YOUR SCORE</p>
+        </div>
+
+        <!-- RESULT STATS -->
+        <div class="result-stats">
+
+            <div class="result-card">
+                <span>✓</span>
+                <h2 id="correct">0</h2>
+                <p>Correct Answers</p>
+            </div>
+
+            <div class="result-card">
+                <span>✕</span>
+                <h2 id="incorrect">0</h2>
+                <p>Incorrect Answers</p>
+            </div>
+
+            <div class="result-card">
+                <span>🎯</span>
+                <h2 id="accuracy">0%</h2>
+                <p>Accuracy</p>
+            </div>
+
+        </div>
+
+        <!-- XP DETAILS -->
+        <div class="result-xp">
+            <span>⭐</span>
+            <h2 id="xpEarned">0 XP</h2>
+            <p>XP Earned</p>
+        </div>
+
+        <!-- QUIZ DETAILS -->
+        <div class="result-details">
+
+            <p>
+                Language:
+                <strong id="language">-</strong>
+            </p>
+
+            <p>
+                Category:
+                <strong id="category">-</strong>
+            </p>
+
+            <p>
+                Difficulty:
+                <strong id="difficulty">-</strong>
+            </p>
+
+            <p>
+                Date:
+                <strong id="quizDate">-</strong>
+            </p>
+
+        </div>
+
+        <!-- BUTTONS -->
+        <div class="result-buttons">
+
+            <a href="practice.html" class="retry-btn">
+                ↻ Play Again
+            </a>
+
+            <a href="index.html" class="home-btn">
+                Back to Home
+            </a>
+
+        </div>
+
+    </div>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 CODEVERSE. Keep Coding, Keep Growing.</p>
+</footer>
+
+<script src="main.js"></script>
+<script src="result.js"></script>
+
+</body>
+</html>

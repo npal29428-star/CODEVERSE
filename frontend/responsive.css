@@ -1,0 +1,58 @@
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 60px;
+    }
+
+    .hero-visual {
+        max-width: 600px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .language-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .hero-stats {
+        gap: 25px;
+    }
+
+    .language-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .challenge-banner {
+        margin-left: 5%;
+        margin-right: 5%;
+        padding: 28px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-visual {
+        padding: 15px;
+    }
+}

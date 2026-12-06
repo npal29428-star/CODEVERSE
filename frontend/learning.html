@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Learning Hub | CODEVERSE</title>
+
+    <link rel="stylesheet" href="style.css">
+   
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+<header class="navbar">
+    <!-- NAVBAR -->
+    
+
+      <a href="index.html" class="logo">
+        <span class="logo-icon">&lt;/&gt;</span>
+        CODE<span>VERSE</span>
+    </a>
+     <nav>
+        <a href="index.html">Home</a>
+        <a href="languages.html">Languages</a>
+         <a href="learning.html" class="active">Learning</a>
+        <a href="leaderboard.html">Leaderboard</a>
+         <a href="profile.html">Profile</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    </header>
+    <!-- HERO SECTION -->
+    <section class="learning-hero">
+
+        <div class="hero-content">
+              <span class="hero-tag">CODEVERSE LEARNING HUB</span>
+
+            <h1>
+                Learn From The
+                <span>Best Teachers.</span>
+            </h1>
+
+            <p>
+                Explore programming courses and
+                 learn from the best educators on YouTube.
+            </p>
+
+            <div class="learning-search">
+                <span>⌕</span>
+
+                <input
+                    type="text"
+                    id="courseSearch"
+                    placeholder="Search courses, teachers..."
+                    autocomplete="off"
+                >
+            </div>
+
+        </div>
+
+    </section>
+     <!-- CATEGORY FILTER -->
+    <section class="learning-container">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="small-heading">EXPLORE COURSES</span>
+                <h2>Choose Your Learning Path</h2>
+                <p>Find the right course and start learning today.</p>
+            </div>
+
+        </div>
+
+
+        <div class="category-filters" id="categoryFilters">
+
+            <button class="filter-btn active" data-category="All">All</button>
+
+            <button class="filter-btn" data-category="HTML">HTML</button>
+
+            <button class="filter-btn" data-category="CSS">CSS</button>
+
+            <button class="filter-btn" data-category="JavaScript">JavaScript</button>
+
+            <button class="filter-btn" data-category="Java">Java</button>
+
+            <button class="filter-btn" data-category="Python">Python</button>
+
+            <button class="filter-btn" data-category="C">C / C++</button>
+
+            <button class="filter-btn" data-category="SQL">SQL</button>
+
+        </div>
+     </section>
+
+<section class="java-learning-section">
+
+    <div class="java-section-heading">
+        <span>CODEVERSE LEARNING HUB</span>
+        <h2>Explore Programming Videos</h2>
+        <p>Learn step by step with curated video lessons.</p>
+    </div>
+
+    <div class="java-video-grid">
+
+        <!-- VIDEO 1 -->
+        <div class="video-card">
+            <div class="video-info">
+                <span class="video-tag">HTML</span>
+                <h3>HTML Complete Tutorial</h3>
+                <p>Learn HTML fundamentals and understand how webpages are structured.</p>
+                <div class="video-meta">
+                    <span>📚 Web Development</span>
+                    <span>🟢 Beginner</span>
+                </div>
+            </div>
+
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/HcOc7P5BMi4?si=LscqNU9kP0O0sFZY"
+                title="HTML Complete Tutorial"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+        </div>
+
+
+        <!-- VIDEO 2 -->
+        <div class="video-card">
+            <div class="video-info">
+                <span class="video-tag">CSS</span>
+                <h3>CSS Complete Tutorial</h3>
+                <p>Understand styling, colors, layouts and webpage design.</p>
+                <div class="video-meta">
+                    <span>🎨 Web Design</span>
+                    <span>🟢 Beginner</span>
+                </div>
+            </div>
+
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/ESnrn1kAD4E?si=0PbFeGxEI42Q8R1V"
+                title="CSS Tutorial"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+        </div>
+
+
+        <!-- VIDEO 3 -->
+        <div class="video-card">
+            <div class="video-info">
+                <span class="video-tag">JavaScript</span>
+                <h3>JavaScript Tutorial</h3>
+                <p>Learn JavaScript concepts and add functionality to webpages.</p>
+                <div class="video-meta">
+                    <span>💻 Programming</span>
+                    <span>🟢 Beginner</span>
+                </div>
+            </div>
+
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/VlPiVmYuoqw?si=0h9ruwRCUyb9mI2y"
+                title="JavaScript Tutorial"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+        </div>
+
+
+        <!-- VIDEO 4 -->
+        <div class="video-card">
+            <div class="video-info">
+                <span class="video-tag">JAVA</span>
+                <h3>Java Programming</h3>
+                <p>Explore Java programming concepts and build your coding foundation.</p>
+                <div class="video-meta">
+                    <span>☕ Java Development</span>
+                    <span>🟢 Beginner</span>
+                </div>
+            </div>
+
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/q3AuP01daL4?si=QJlvghieP1B_Pohh"
+                title="Java Programming"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+        </div>
+
+
+        <!-- VIDEO 5 -->
+        <div class="video-card">
+            <div class="video-info">
+                <span class="video-tag">PYTHON</span>
+                <h3>Python Programming</h3>
+                <p>Explore Python basics and learn programming through examples.</p>
+                <div class="video-meta">
+                    <span>🐍 Python</span>
+                    <span>🟢 Beginner</span>
+                </div>
+            </div>
+
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/5kf-SdT7hrQ?si=3U2ApiziI7mbWeZf"
+                title="Python Programming"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+        </div>
+
+
+        <!-- VIDEO 6 -->
+        <div class="video-card">
+            <div class="video-info">
+                <span class="video-tag">C PROGRAMMING</span>
+                <h3>C Programming Tutorial</h3>
+                <p>Understand programming fundamentals using the C language.</p>
+                <div class="video-meta">
+                    <span>💻 C Language</span>
+                    <span>🟢 Beginner</span>
+                </div>
+            </div>
+
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/YcF3rhW3b6o?si=79muS65Cb_gJoY_N"
+                title="C Programming"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+        </div>
+
+
+        <!-- VIDEO 7 -->
+        <div class="video-card">
+            <div class="video-info">
+                <span class="video-tag">C++</span>
+                <h3>C++ Programming Tutorial</h3>
+                <p>Learn C++ programming and explore its important concepts.</p>
+                <div class="video-meta">
+                    <span>💻 C++ Development</span>
+                    <span>🟢 Beginner</span>
+                </div>
+            </div>
+
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/RwS3zlFJczA?si=nGcMBO0eUH3VbVqW"
+                title="C++ Programming"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+        </div>
+
+
+        <!-- VIDEO 8 -->
+        <div class="video-card">
+            <div class="video-info">
+                <span class="video-tag">SQL</span>
+                <h3>SQL Complete Tutorial</h3>
+                <p>Learn database queries and understand SQL fundamentals.</p>
+                <div class="video-meta">
+                    <span>🗄️ Database</span>
+                    <span>🟢 Beginner</span>
+                </div>
+            </div>
+
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/hlGoQC332VM?si=PK6yZWvATJfylFKq"
+                title="SQL Tutorial"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+        </div>
+
+
+        <!-- VIDEO 9 -->
+        <div class="video-card">
+            <div class="video-info">
+                <span class="video-tag">DBMS</span>
+                <h3>DBMS Tutorial</h3>
+                <p>Explore database management concepts and their applications.</p>
+                <div class="video-meta">
+                    <span>🗄️ Database Management</span>
+                    <span>🟢 Beginner</span>
+                </div>
+            </div>
+
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/aZb0iu4uGwA?si=Sywc9wLPsD5716Nq"
+                title="DBMS Tutorial"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+        </div>
+
+
+        <!-- VIDEO 10 -->
+        <div class="video-card">
+            <div class="video-info">
+                <span class="video-tag">PROGRAMMING</span>
+                <h3>Programming Concepts</h3>
+                <p>Explore programming concepts and improve your coding knowledge.</p>
+                <div class="video-meta">
+                    <span>📚 Learning</span>
+                    <span>🟢 Beginner</span>
+                </div>
+            </div>
+
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/mlIUKyZIUUU?si=DtwrUvX8WsRIG6KG"
+                title="Programming Tutorial"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+        </div>
+
+    </div>
+   
+<p class="no-courses" id="noCourses" hidden>
+    No videos found. Try another search or category.
+</p>
+</section>
+
+
+    <!-- FOOTER -->
+    <footer class="learning-footer">
+
+        <h3>CODEVERSE</h3>
+
+        <p>
+            Learn. Practice. Grow.
+        </p>
+
+        <p class="copyright">
+            © 2026 CODEVERSE. All Rights Reserved.
+        </p>
+
+    </footer>
+ <script src="main.js" defer></script>
+ <script src="learning.js" defer></script>
+</body>
+</html>

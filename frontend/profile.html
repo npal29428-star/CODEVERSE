@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | CODEVERSE</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">CODE<span>VERSE</span></a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="languages.html">Languages</a>
+         <a href="learning.html">Learning</a>
+        <a href="leaderboard.html">Leaderboard</a>
+         <a href="profile.html" class="active">Profile</a>
+        <a href="about.html">About</a>
+</header>
+
+<section class="profile-page">
+
+    <div class="profile-heading">
+        <span>MY ACCOUNT</span>
+        <h1>My <span>Profile</span></h1>
+        <p>Track your coding journey and achievements.</p>
+    </div>
+
+    <div class="profile-card">
+
+        <div class="profile-avatar">👩‍💻</div>
+
+        <div class="profile-info">
+            <h2 id="userName">Code Learner</h2>
+
+            <p>
+                Player ID:
+                <strong id="playerId">Generating...</strong>
+            </p>
+
+            <span class="level-badge">
+                ⭐ Beginner Developer
+            </span>
+        </div>
+
+        <button class="edit-profile-btn" onclick="editProfile()">
+            ✎ Edit Profile
+        </button>
+
+    </div>
+
+    <!-- PROFILE STATISTICS -->
+
+    <div class="profile-stats">
+
+        <div class="profile-stat-card">
+            <span>📝</span>
+            <h2 id="totalQuizzes">0</h2>
+            <p>Total Quizzes</p>
+        </div>
+
+        <div class="profile-stat-card">
+            <span>🏆</span>
+            <h2 id="highestScore">0</h2>
+            <p>Highest Score</p>
+        </div>
+
+        <div class="profile-stat-card">
+            <span>⚡</span>
+            <h2 id="totalXP">0</h2>
+            <p>Total XP</p>
+        </div>
+
+        <div class="profile-stat-card">
+            <span>🎯</span>
+            <h2 id="averageAccuracy">0%</h2>
+            <p>Average Accuracy</p>
+        </div>
+
+    </div>
+
+    <!-- PROFILE CONTENT -->
+
+    <div class="profile-content">
+
+        <div class="profile-section">
+
+            <h2>🏅 My Achievements</h2>
+
+            <div class="achievement-grid">
+
+                <div class="achievement-card" id="firstQuizAchievement">
+                    <span>🚀</span>
+                    <h3>First Quiz</h3>
+                    <p>Complete your first quiz.</p>
+                    <small class="achievement-status">Locked</small>
+                </div>
+
+                <div class="achievement-card" id="quizMasterAchievement">
+                    <span>🔥</span>
+                    <h3>Quiz Master</h3>
+                    <p>Complete 10 quizzes.</p>
+                    <small class="achievement-status">Locked</small>
+                </div>
+
+                <div class="achievement-card" id="perfectScoreAchievement">
+                    <span>💎</span>
+                    <h3>Perfect Score</h3>
+                    <p>Get 100% accuracy.</p>
+                    <small class="achievement-status">Locked</small>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RECENT QUIZ HISTORY -->
+
+        <div class="profile-section">
+
+            <h2>📊 Recent Quiz History</h2>
+
+            <div id="quizHistory" class="quiz-history">
+                <p>No quiz history available yet.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+    <p>© 2026 CODEVERSE. Keep Coding, Keep Growing.</p>
+</footer>
+
+<script src="main.js"></script>
+<script src="profile.js"></script>
+
+</body>
+</html>

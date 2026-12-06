@@ -1,0 +1,20 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.sql
+*.sql.zip
+
+# Dependencies
+node_modules/
+vendor/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Private database configuration
+backend/db.php
+backend/config.phps
